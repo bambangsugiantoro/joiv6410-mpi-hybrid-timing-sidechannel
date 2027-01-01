@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article (JOIV, manuscript 6410) and this archive."
+title: "Code and data for: Hardware Normalized Scalability and Timing Side Channel Security Analysis of MPI Kernels on a Hybrid Performance and Efficiency Core Processor"
+authors:
+  - family-names: Sugiantoro
+    given-names: Bambang
+    affiliation: "Universitas Islam Negeri Sunan Kalijaga, Yogyakarta, Indonesia"
+  - family-names: Solekhudin
+    given-names: Imam
+    affiliation: "Universitas Gadjah Mada, Yogyakarta, Indonesia"
+license: MIT
+repository-code: "REPLACE_WITH_GITHUB_URL"
+doi: "REPLACE_WITH_ZENODO_DOI"
