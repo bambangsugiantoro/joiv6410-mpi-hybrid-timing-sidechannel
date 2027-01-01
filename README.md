@@ -4,7 +4,7 @@ Companion repository of the article submitted to *JOIV: International Journal on
 "Hardware Normalized Scalability and Timing Side Channel Security Analysis of Compute Bound Memory Bound and Communication Bound
 MPI Kernels on a Hybrid Performance and Efficiency Core Processor" (B. Sugiantoro, I. Solekhudin).
 
-Citation: see `CITATION.cff` (GitHub: "Cite this repository"). Archive DOI: REPLACE_WITH_ZENODO_DOI.
+Citation: see `CITATION.cff` (GitHub: "Cite this repository"). Archive DOI: see the Zenodo record linked from the latest release of this repository.
 
 ## Contents
 | Path | What it is |
