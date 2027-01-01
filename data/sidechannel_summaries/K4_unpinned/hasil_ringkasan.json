@@ -1,0 +1,15 @@
+{
+ "window_s": 0.05,
+ "n_windows": 8400,
+ "classes": [
+  "comm",
+  "compute",
+  "idle",
+  "memory",
+  "mixed"
+ ],
+ "accuracy_loro": 0.6655952380952381,
+ "chance": 0.2,
+ "permutation_mean": 0.19845238095238096,
+ "permutation_max": 0.20595238095238094
+}
