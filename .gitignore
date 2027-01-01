@@ -1,0 +1,8 @@
+*.o
+tsc_probe
+comm_mpi
+stream_mpi
+matmul_mpi
+montecarlo_pi_mpi
+__pycache__/
+data/sidechannel_raw/
